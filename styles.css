@@ -1,0 +1,17 @@
+h1 {
+    color: rgb(67, 128, 1);
+    text-align: center;
+}
+h2 {
+    color: rgb(1, 67, 128);
+    text-align: left;
+}
+.bf {
+    color: orange;
+}
+.l {
+    color: rgb(157, 3, 85);
+}
+.d {
+    color: rgb(118, 4, 46);
+}
